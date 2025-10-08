@@ -1,0 +1,59 @@
+# Node.js dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+
+# Environment variables
+.env
+.env.local
+.env.development
+.env.test
+.env.production
+
+# Logs
+logs/
+*.log
+
+# Temporary execution files
+temp/
+*.tmp
+*.temp
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Build outputs
+dist/
+build/
+out/
+
+# Coverage reports
+coverage/
+.nyc_output/
+
+# OS files
+Thumbs.db
+Desktop.ini
+
+# Test and debug files (optional - uncomment if you want to ignore)
+# test.js
+# minimal.js
+# debug.js
+# http-test.js
+# simple-server.js
+# test-server.js
+# run-tests.ps1
+# simple-test.ps1
+
+# Documentation (optional - keep these committed for reference)
+# test-curl.md
+# TROUBLESHOOTING.md
+# VISUAL.md
+# README-URGENT.md
